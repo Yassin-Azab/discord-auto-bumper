@@ -1,9 +1,9 @@
 {
-  "current_account": 3,
+  "current_account": 0,
   "bumps_done_this_account": 0,
-  "next_bump_time": "2026-12-21T02:45:07.888141",
-  "last_bump_time": "2026-12-21T00:27:07.888141",
-  "bumps_done": 2,
+  "next_bump_time": "2026-12-21T08:31:28.077336",
+  "last_bump_time": "2026-12-21T06:06:28.077336",
+  "bumps_done": 0,
   "cached_cmd_version": {
     "id": "947088344167366698",
     "version": "1537286355519021118",
