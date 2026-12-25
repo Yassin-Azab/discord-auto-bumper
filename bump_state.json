@@ -1,9 +1,9 @@
 {
-  "current_account": 0,
+  "current_account": 1,
   "bumps_done_this_account": 0,
-  "next_bump_time": "2026-12-25T00:06:17.304818",
-  "last_bump_time": "2026-12-24T21:38:17.304818",
-  "bumps_done": 2,
+  "next_bump_time": "2026-12-25T04:14:16.247499",
+  "last_bump_time": "2026-12-25T01:52:16.247499",
+  "bumps_done": 0,
   "cached_cmd_version": {
     "id": "947088344167366698",
     "version": "1537286355519021118",
@@ -23,5 +23,5 @@
       "global_popularity_rank": 1
     }
   },
-  "version_last_updated": "2026-12-23T22:02:57.578347"
+  "version_last_updated": "2026-12-25T01:52:16.386785"
 }
